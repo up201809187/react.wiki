@@ -1,1 +1,1 @@
-<p></p>
+<p>Provide a brief insight on your assessment of the "maintainability" status (cost/effort to add/fix features/faults) of the project, based on your experience while tackling the issues. You can use a 6-scaled rating (A to F) or a Likert-scale (1 to 5) to score the quality level of knowledge artifacts (documentation, source-code, community support, etc.), detailing and explaining why you gave it that rating, and suggesting concrete improvements on each artifact. </p>
